@@ -1,0 +1,12 @@
+export { default as Agents } from './Agents';
+export { default as Developers } from './Developers';
+export { default as Faq } from './Faq';
+export { default as Features } from './Features';
+export { default as FinalCta } from './FinalCta';
+export { default as Hero } from './Hero';
+export { default as Pricing } from './Pricing';
+export { default as Resources } from './Resources';
+export { default as Showcase } from './Showcase';
+export { default as Stats } from './Stats';
+export { default as Testimonials } from './Testimonials';
+export { default as UseCases } from './UseCases';
