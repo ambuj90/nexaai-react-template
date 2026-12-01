@@ -1,0 +1,90 @@
+@import './theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg font-sans text-[15.5px] leading-relaxed text-fg antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+    transition: background-color 0.3s, color 0.3s;
+  }
+  h1, h2, h3, h4 {
+    @apply font-semibold tracking-tight text-fg;
+  }
+  ::selection {
+    @apply bg-accent text-accent-fg;
+  }
+  :focus-visible {
+    @apply rounded-md outline outline-2 outline-offset-2 outline-accent-ink;
+  }
+}
+
+@layer components {
+  /* Section rhythm */
+  .section {
+    @apply py-20 md:py-28;
+  }
+
+  /* Hairline surfaces — the core card look */
+  .panel {
+    @apply rounded-2xl border border-line bg-surface;
+  }
+
+  /* Editorial serif accent used inside headings: <em class="serif">…</em> */
+  .serif {
+    @apply font-serif font-normal italic tracking-normal;
+  }
+
+  /* Small mono label */
+  .kbd-label {
+    @apply font-mono text-[11px] uppercase tracking-[.14em] text-subtle;
+  }
+
+  /* Subtle dotted grid used behind visuals */
+  .bg-grid {
+    background-image: radial-gradient(rgb(var(--fg) / 0.09) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+  .mask-fade {
+    -webkit-mask-image: radial-gradient(ellipse at center, #000 40%, transparent 75%);
+    mask-image: radial-gradient(ellipse at center, #000 40%, transparent 75%);
+  }
+  .mask-edges {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Reveal-on-scroll (see components/ui/Reveal.jsx) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

@@ -1,0 +1,60 @@
+/* ==========================================================================
+   NexaAI design tokens
+   Values are space-separated RGB channels so Tailwind opacity modifiers work
+   (e.g. bg-accent/20). Change these to re-brand the whole template.
+   ========================================================================== */
+
+:root {
+  /* Light — warm paper, graphite ink */
+  --bg: 247 246 242;
+  --surface: 255 255 255;
+  --surface-2: 240 239 234;
+  --surface-3: 230 229 223;
+  --fg: 14 16 15;
+  --muted: 92 96 92;
+  --subtle: 140 143 138;
+  --line: 222 220 213;
+  --shadow: 20 22 18;
+
+  /* Brand accent — "signal lime". accent-ink is the text-safe variant. */
+  --accent: 200 245 96;
+  --accent-fg: 14 16 15;
+  --accent-ink: 72 104 0;
+
+  /* Data / status colours, used sparingly */
+  --signal-blue: 64 120 255;
+  --signal-amber: 214 140 20;
+  --signal-rose: 220 70 90;
+
+  color-scheme: light;
+}
+
+/* .theme-dark scopes the dark palette to one element (featured pricing card,
+   final CTA) so those stay dark in both themes. */
+.dark,
+.theme-dark {
+  /* Dark — near-black graphite, never pure #000 */
+  --bg: 10 11 10;
+  --surface: 18 19 18;
+  --surface-2: 25 27 25;
+  --surface-3: 34 36 34;
+  --fg: 237 237 231;
+  --muted: 156 159 153;
+  --subtle: 108 111 106;
+  --line: 38 40 38;
+  --shadow: 0 0 0;
+
+  --accent: 200 245 96;
+  --accent-fg: 14 16 15;
+  --accent-ink: 200 245 96;
+
+  --signal-blue: 110 156 255;
+  --signal-amber: 240 180 70;
+  --signal-rose: 255 110 128;
+
+  color-scheme: dark;
+}
+
+.theme-dark {
+  color: rgb(var(--fg));
+}
