@@ -1,10 +1,26 @@
-# NexaAI — AI SaaS & Technology React Template
+<div align="center">
 
-A premium, production-ready landing template for **AI startups, SaaS platforms, ML products, AI agents, automation tools and developer platforms** — built with **React 18 + Tailwind CSS 3**.
+# NexaAI: AI SaaS & Technology React Template
+
+**[Live demo](https://ambuj90.github.io/nexaai-react-template/)** · **[Case study](https://ambujsharma.com/work/nexaai-react-template/)** · Open source, MIT
+
+![React](https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite_5-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_3-06B6D4?logo=tailwindcss&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![GitHub Pages](https://img.shields.io/badge/demo-GitHub_Pages-222?logo=github)](https://ambuj90.github.io/nexaai-react-template/)
+
+![NexaAI hero section](docs/screenshots/hero.png)
+
+</div>
+
+A premium, production-ready landing template for **AI startups, SaaS platforms, ML products, AI agents, automation tools and developer platforms**, built with **React 18 + Tailwind CSS 3**.
 
 NexaAI deliberately avoids the generic "AI website" look (purple gradients, glowing orbs, glass everywhere). Instead it uses an editorial type pairing, warm neutral surfaces, a single signal-lime accent, and real product-UI compositions as visuals.
 
 **Stack:** Vite 5 · React 18 · Tailwind CSS 3 · lucide-react icons · zero animation libraries
+
+<img src="docs/screenshots/mobile.png" alt="NexaAI on a phone" width="260" align="right">
 
 ---
 
@@ -173,6 +189,10 @@ Latest Chrome, Edge, Firefox and Safari on desktop, iOS and Android.
 
 ## Credits
 Placeholder companies, people and metrics are fictional. Fonts: Inter Tight, Instrument Serif, JetBrains Mono (SIL OFL). Icons: lucide (ISC).
+
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 MIT — see [LICENSE](LICENSE).
